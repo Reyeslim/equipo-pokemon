@@ -1,4 +1,4 @@
-# PokéDex · Repaso de Live Coding (Sprint 6)
+# PokéDex
 
 Mini-proyecto práctico para repasar el flujo del Frontend, el posicionamiento `sticky` doble, las Promesas (`resolve` y `reject`) y `fetch()` con `async/await` usando PokéAPI y `localStorage`.
 
